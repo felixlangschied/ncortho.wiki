@@ -1,6 +1,6 @@
 Welcome to the ncortho wiki!
 
-# Table of Contents
+## Table of Contents
 * Introduction
 * Covariance Model construction
   * [Input Data](https://github.com/felixlangschied/ncortho/wiki/Input-Data)
