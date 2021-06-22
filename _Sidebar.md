@@ -3,5 +3,6 @@
 #### [[Home]]
 
 ## Covariance Model construction
+#### [[Choosing core species]]
 #### [[Input Data]]
 #### [[Running CM construction]]
