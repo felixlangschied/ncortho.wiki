@@ -3,10 +3,28 @@
 ## Input data
 
 ### Pairwise orthologs
+When preparing your input data, you will need one pairwise ortholog file per core species you are using. This pairwise orthologs file should:
+* be Tab separated
+* have orthologs of the **reference** species in the **first** column
+* have orthologs of the **core** species in the **second** column
+
+Example:
+```
+HUMAN00001	GORGO02140	1:1	604910
+HUMAN00008	GORGO02141	1:1	995108
+HUMAN00023	GORGO02142	1:1	807473
+HUMAN00028	GORGO02144	1:1	978496
+```
+An easy way to obtain this data is by using the [OMA Genome Pair View)(https://omabrowser.org/oma/genomePW/).
+
+It is however important to remember, that the IDs in the pairwise orthologs file have to **match one ID type** in the GFF3 file you are using!
 
 ### Reference miRNAs
 
-### Running nc_coreset
+### Parameters file
+
+## Running nc_coreset
+Full help text:
 
 ```
 ###########################################
@@ -34,5 +52,3 @@ optional arguments:
                         set to "no" if you only want to create the alignment
   --idtype [str]        Choose the ID in the reference gff file that is compared to the IDs in the pairwise orthologs file (default:ID) Options: ID, Name, GeneID, gene_id
 ```
-
-## Parameters file
