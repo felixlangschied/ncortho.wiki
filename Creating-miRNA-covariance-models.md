@@ -22,9 +22,9 @@ HUMAN00008	GORGO02141	1:1	995108
 HUMAN00023	GORGO02142	1:1	807473
 HUMAN00028	GORGO02144	1:1	978496
 ```
-An easy way to obtain this data is by using the [OMA Genome Pair View](https://omabrowser.org/oma/genomePW/).
+An easy way to obtain this data is by using the [OMA Genome Pair View](https://omabrowser.org/oma/genomePW/). If your reference/core species set contains taxa that are not part of the OMA database, you might want to use [OMA standalone](https://omabrowser.org/standalone/) or another ortholog detection tool of your choice.
 
-It is however important to remember, that the IDs in the pairwise orthologs file have to **match an ID type** in the GFF3 file you are using! (Hint: ncOrtho will only read lines in the GFF3 file that have the keyword "gene" in the second column) 
+It is important to remember however, that the IDs in the pairwise orthologs file have a **matching ID type** in the GFF3 file you are using! (Hint: ncOrtho will only read lines in the GFF3 file that have the keyword "gene" in the second column) 
 
 ### Reference miRNAs
 
