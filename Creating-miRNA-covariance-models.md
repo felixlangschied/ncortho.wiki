@@ -1,6 +1,6 @@
-## Choosing core species
+# Choosing core species
 
-## Input data
+# Input data
 
 * Genomic sequence in FASTA format (e.g "genomic.fna" from RefSeq)
 * Genome annotation in GFF3 format (e.g. "genomic.gff" from RefSeq)
@@ -29,7 +29,7 @@ It is however important to remember, that the IDs in the pairwise orthologs file
 
 ### Parameters file
 
-## Running nc_coreset
+# Running nc_coreset
 Full help text:
 
 ```
