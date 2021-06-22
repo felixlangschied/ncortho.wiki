@@ -4,4 +4,4 @@ Welcome to the ncortho wiki!
 * Introduction
 * Covariance Model construction
   * [Input Data](https://github.com/felixlangschied/ncortho/wiki/Input-Data)
-  * Running CM construction
+  * [Running CM construction](https://github.com/felixlangschied/ncortho/wiki/Running-CM-construction)
