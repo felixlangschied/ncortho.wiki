@@ -1,6 +1,6 @@
 # Content
 ## Introduction
-- [[Home]]
+- **[[Home]]**
 
 ## Covariance Model construction
 - [[Input Data]]
