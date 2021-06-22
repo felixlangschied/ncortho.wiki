@@ -2,10 +2,10 @@
 
 # Input data
 
-* Genomic sequence in FASTA format (e.g "genomic.fna" from RefSeq)
-* Genome annotation in GFF3 format (e.g. "genomic.gff" from RefSeq)
+* Genomic sequence in FASTA format (e.g "genomic.fna" from RefSeq or "dna.toplevel.fa" from Ensembl)
+* Genome annotation in GFF3 format (e.g. "genomic.gff" from RefSeq or ".gff3" from Ensembl)
 * Pairwise orthologs of all proteins between the reference and each core species
-* tab separated file containing the position and sequence of each 
+* Tab separated file containing the position and sequence of each 
 miRNA for which a model should be constructed
 
 ### Pairwise orthologs
@@ -27,6 +27,8 @@ An easy way to obtain this data is by using the [OMA Genome Pair View](https://o
 It is important to remember however, that the IDs in the pairwise orthologs file have a **matching ID type** in the GFF3 file you are using! (Hint: ncOrtho will only read lines in the GFF3 file that have the keyword "gene" in the second column) 
 
 ### Reference miRNAs
+
+
 
 ### Parameters file
 
