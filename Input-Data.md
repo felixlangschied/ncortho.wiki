@@ -6,7 +6,7 @@
 * Tab separated file containing the position and sequence of each 
 miRNA for which a model should be constructed
 
-### Pairwise orthologs
+## Pairwise orthologs
 When preparing your input data, you will need one pairwise ortholog file per core species you are using. These pairwise orthologs files should:
 * be Tab separated
 * have orthologs of the **reference** species in the **first** column
@@ -24,8 +24,8 @@ An easy way to obtain this data is by using the [OMA Genome Pair View](https://o
 
 It is important to remember however, that the IDs in the pairwise orthologs file need to have a **matching ID type** in the GFF3 file you are using! (Hint: ncOrtho will only read lines in the GFF3 file that have the keyword "gene" in the second column) 
 
-### Reference miRNAs
+## Reference miRNAs
 
 
 
-### Parameters file
+## Parameters file
