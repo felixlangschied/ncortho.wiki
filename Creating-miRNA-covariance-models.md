@@ -16,7 +16,7 @@ When preparing your input data, you will need one pairwise ortholog file per cor
 
 Example:
 ```
-# Homo_sapiens	Gorilla_gorilla	type	group
+# H_sapiens	G_gorilla	type	group
 HUMAN00001	GORGO02140	1:1	604910
 HUMAN00008	GORGO02141	1:1	995108
 HUMAN00023	GORGO02142	1:1	807473
