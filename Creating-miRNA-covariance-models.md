@@ -2,8 +2,14 @@
 
 ## Input data
 
+* Genomic sequence in FASTA format (e.g "genomic.fna" from RefSeq)
+* Genome annotation in GFF3 format (e.g. "genomic.gff" from RefSeq)
+* Pairwise orthologs of all proteins between the reference and each core species
+* tab separated file containing the position and sequence of each 
+miRNA for which a model should be constructed
+
 ### Pairwise orthologs
-When preparing your input data, you will need one pairwise ortholog file per core species you are using. This pairwise orthologs file should:
+When preparing your input data, you will need one pairwise ortholog file per core species you are using. These pairwise orthologs files should:
 * be Tab separated
 * have orthologs of the **reference** species in the **first** column
 * have orthologs of the **core** species in the **second** column
@@ -17,7 +23,7 @@ HUMAN00028	GORGO02144	1:1	978496
 ```
 An easy way to obtain this data is by using the [OMA Genome Pair View)(https://omabrowser.org/oma/genomePW/).
 
-It is however important to remember, that the IDs in the pairwise orthologs file have to **match one ID type** in the GFF3 file you are using!
+It is however important to remember, that the IDs in the pairwise orthologs file have to **match an ID type** in the GFF3 file you are using! (Hint: ncOrtho will only read lines in the GFF3 file that have the keyword "gene" in the second column) 
 
 ### Reference miRNAs
 
