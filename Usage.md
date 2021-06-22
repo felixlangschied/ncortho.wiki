@@ -1,3 +1,5 @@
-# Coreset construction
+# Creating covariance models of miRNAs
 
-# ncOrtho
+## Input data
+
+### Parameters file
