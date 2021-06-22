@@ -1,4 +1,9 @@
-Full help text:
+## Quick Start
+```
+python nc_coreset.py -p <parameters.yaml> -n <mirnas.tsv> -o <outdir>
+```
+
+## Full help text:
 
 ```
 ###########################################
