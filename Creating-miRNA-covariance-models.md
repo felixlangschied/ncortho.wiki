@@ -1,3 +1,3 @@
-# Input data
+## Input data
 
 ## Parameters file
