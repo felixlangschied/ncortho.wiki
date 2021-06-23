@@ -7,5 +7,8 @@
 #### [[Input Data]]
 #### [[Running CM construction]]
 
+## Ortholog Search
+#### [[Search Input]]
+
 ## Support
 #### [[Known Issues]]
