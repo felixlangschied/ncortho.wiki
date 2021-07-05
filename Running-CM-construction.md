@@ -6,15 +6,16 @@ python nc_coreset.py -p <parameters.yaml> -n <mirnas.tsv> -o <outdir>
 ## Full help text:
 
 ```
+
 ###########################################
 ###                                     ###
 ###   ncOrtho - core set construction   ###
 ###                                     ###
 ###########################################
 
-usage: python nc_coreset.py [-h] [-p <path>] [-n <path>] [-o <path>] [--threads [int]] [--mgi [int]] [--dust [yes/no]] [--create_model [yes/no]] [--idtype [str]]
+usage: ncCreate [-h] [-p <path>] [-n <path>] [-o <path>] [--threads [int]] [--mgi [int]] [--dust [yes/no]] [--create_model [yes/no]] [--idtype [str]]
 
-core set construction
+Build Covariance models
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -26,8 +27,9 @@ optional arguments:
                         path for the output folder
   --threads [int]       number of CPU cores to use
   --mgi [int]           maximum number of gene insertions
-  --dust [yes/no]       Use BLASTn dust filter. Decreases number of models created but improves runtime and possibly specificity
+  --dust [yes/no]       Use BLASTn dust filter. Will not build models from repeat regions. (Default: yes)
   --create_model [yes/no]
                         set to "no" if you only want to create the alignment
   --idtype [str]        Choose the ID in the reference gff file that is compared to the IDs in the pairwise orthologs file (default:ID) Options: ID, Name, GeneID, gene_id
+
 ```
