@@ -46,7 +46,7 @@ You can retrieve this information from popular databases like [miRBase](http://w
 
 ## Parameters file
 
-To provide better readability and a more user-friendly input, ncOrtho will read the paths to the various input files from a parameter file in [YAML](https://yaml.org/) format. Before each analysis, modify the [example file](ncOrtho/nc_coreset/example_parameters.yaml) to match your species of interest and supply paths to appropriate files on your local system.
+To provide better readability and a more user-friendly input, ncOrtho will read the paths to the various input files from a parameter file in [YAML](https://yaml.org/) format. Before each analysis, modify the [example file](ncOrtho/coreset/example_parameters.yaml) to match your species of interest and supply paths to appropriate files on your local system.
 
 Example file:
 ```
