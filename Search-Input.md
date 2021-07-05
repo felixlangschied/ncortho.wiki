@@ -1,3 +1,13 @@
+## Overview
+* Required:
+  * Covariance models
+  * Reference miRNAs
+  * Query Genome
+  * Reference Genome
+* Optional:
+  * 
+
+
 ## Covariance models
 
 * Filename of model has to exactly match the identifier in the Tab separated miRNA input file
