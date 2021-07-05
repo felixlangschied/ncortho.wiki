@@ -1,8 +1,8 @@
 ## Overview
 * [Covariance models](https://github.com/felixlangschied/ncortho/wiki/Search-Input#covariance-models)
 * [Reference miRNAs](https://github.com/felixlangschied/ncortho/wiki/Search-Input#reference-mirnas)
-* Query Genome
-* Reference Genome
+* [Query Genome](https://github.com/felixlangschied/ncortho/wiki/Search-Input#fasta-data)
+* [Reference Genome](https://github.com/felixlangschied/ncortho/wiki/Search-Input#fasta-data)
 * [Optional Parameters](https://github.com/felixlangschied/ncortho/wiki/Search-Input#optional-parameters)
 
 ## Covariance models
@@ -30,6 +30,9 @@ hsa-mir-30c-1	NC_000001.11	40757284	40757372	+	ACCAUGCUGUAGUGUGUGUAAACAUCCUACACU
 hsa-mir-6733	NC_000001.11	43171652	43171712	-	GUGCUUGGGAAAGACAAACUCAGAGUUCCCUUCUUGUGAGCUCAGUGUCUGGAUUUCCUAG	NA
 ```
 You can retrieve this information from popular databases like [miRBase](http://www.mirbase.org/).
+
+## Fasta data
+* Genomic sequence in FASTA format (e.g "genomic.fna" from RefSeq or "dna.toplevel.fa" from Ensembl)
 
 ## Optional Parameters
 
