@@ -48,6 +48,8 @@ You can retrieve this information from popular databases like [miRBase](http://w
 
 To provide better readability and a more user-friendly input, ncOrtho will read the paths to the various input files from a parameter file in [YAML](https://yaml.org/) format. Before each analysis, modify the [example file](https://github.com/felixlangschied/ncortho/blob/master/ncOrtho/coreset/example_parameters.yaml) to match your species of interest and supply paths to appropriate files on your local system.
 
+Do not change the "type" mapping in the parameters file to other strings. You can, however, add as many core species as you might like by adding the corresponding blocks.
+
 Example file:
 ```
 ---
