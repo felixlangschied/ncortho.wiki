@@ -1,5 +1,5 @@
 ## Overview
-* Required:
+* **Required**:
   * Covariance models
   * Reference miRNAs
   * Query Genome
