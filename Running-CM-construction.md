@@ -20,7 +20,7 @@ Required Arguments:
   -p <path>, --parameters <path>
                         Path to the parameters file in yaml format
   -n <path>, --ncrna <path>
-                        Path to tab separated file of reference miRNA
+                        Path to tab separated file of reference miRNAs information
   -o <path>, --output <path>
                         Path for the output folder
 
@@ -31,5 +31,4 @@ Optional Arguments:
   --create_model [yes/no]
                         set to "no" if you only want to create the alignment. (Default: yes)
   --idtype [str]        Choose the ID in the reference gff file that is compared to the IDs in the pairwise orthologs file (default:ID) Options: ID, Name, GeneID, gene_id
-
 ```
