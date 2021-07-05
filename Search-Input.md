@@ -10,8 +10,29 @@
 
 ## Covariance models
 
-* Filename of model has to exactly match the identifier in the Tab separated miRNA input file
-* Covariance model file has to have the ending ".cm" 
+* Path to directory that contains a covariance model for each reference miRNA
+* Filename of the model has to exactly match the identifier in the Tab separated miRNA input file
+* Covariance model file has to have the ending ".cm"
+
+## Reference miRNAs
+
+Information about all reference miRNAs has to be supplied in a single Tab separated file with 7 columns:
+1. Unique miRNA id
+2. Contig/Chromosome id (needs to match the one in the reference GFF file!)
+3. Start
+4. Stop
+5. Strand (+ or -)
+6. pre-miRNA sequence
+7. mature miRNA sequence (no features that use the mature sequence are as of yet implemented. Therefore this column can be filled with a placeholder like "NA" or "None")
+
+Example:
+```
+hsa-mir-552	NC_000001.11	34669599	34669694	-	AACCAUUCAAAUAUACCACAGUUUGUUUAACCUUUUGCCUGUUGGUUGAAGAUGCCUUUCAACAGGUGACUGGUUAGACAAACUGUGGUAUAUACA	NA
+hsa-mir-30e	NC_000001.11	40754355	40754446	+	GGGCAGUCUUUGCUACUGUAAACAUCCUUGACUGGAAGCUGUAAGGUGUUCAGAGGAGCUUUCAGUCGGAUGUUUACAGCGGCAGGCUGCCA	NA
+hsa-mir-30c-1	NC_000001.11	40757284	40757372	+	ACCAUGCUGUAGUGUGUGUAAACAUCCUACACUCUCAGCUGUGAGCUCAAGGUGGCUGGGAGAGGGUUGUUUACUCCUUCUGCCAUGGA	NA
+hsa-mir-6733	NC_000001.11	43171652	43171712	-	GUGCUUGGGAAAGACAAACUCAGAGUUCCCUUCUUGUGAGCUCAGUGUCUGGAUUUCCUAG	NA
+```
+You can retrieve this information from popular databases like [miRBase](http://www.mirbase.org/).
 
 ## Full help text
 
