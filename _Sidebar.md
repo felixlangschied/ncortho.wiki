@@ -8,7 +8,7 @@
 #### [[Running CM construction]]
 
 ## Ortholog Search
-#### [[Running orthology search]]
+#### [[Running the orthology search]]
 
 ## Support
 #### [[Known Issues]]
