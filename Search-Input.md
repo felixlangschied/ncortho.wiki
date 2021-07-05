@@ -1,9 +1,9 @@
 ## Overview
-*[Covariance models](https://github.com/felixlangschied/ncortho/wiki/Search-Input#covariance-models)
-*[Reference miRNAs](https://github.com/felixlangschied/ncortho/wiki/Search-Input#reference-mirnas)
-*Query Genome
-*Reference Genome
-*[Optional Parameters](https://github.com/felixlangschied/ncortho/wiki/Search-Input#optional-parameters)
+* [Covariance models](https://github.com/felixlangschied/ncortho/wiki/Search-Input#covariance-models)
+* [Reference miRNAs](https://github.com/felixlangschied/ncortho/wiki/Search-Input#reference-mirnas)
+* Query Genome
+* Reference Genome
+* [Optional Parameters](https://github.com/felixlangschied/ncortho/wiki/Search-Input#optional-parameters)
 
 ## Covariance models
 
