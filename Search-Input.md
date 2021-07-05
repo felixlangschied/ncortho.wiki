@@ -1,6 +1,6 @@
 ## Overview
 * **Required**:
-  * Covariance models
+  * [Covariance models](https://github.com/felixlangschied/ncortho/wiki/Search-Input#covariance-models)
   * Reference miRNAs
   * Query Genome
   * Reference Genome
