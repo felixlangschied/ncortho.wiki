@@ -35,8 +35,6 @@ You can retrieve this information from popular databases like [miRBase](http://w
 ## Fasta data
 * Genomic sequence in FASTA format (e.g "genomic.fna" from RefSeq or "dna.toplevel.fa" from Ensembl)
 
-## Optional Parameters
-
 ## Full help text
 
 ```
