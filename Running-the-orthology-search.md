@@ -67,16 +67,16 @@ Required Arguments:
 
 Optional Arguments:
   --queryname [str]     Name for the output directory (Use this if you run ncOrtho for multiple taxa whose genome file has the same name)
-  --cpu [int]           number of cpu cores ncOrtho should use
-  --cm_cutoff [float]   cmsearch bit score cutoff
-  --minlength [float]   CMsearch hit in the query species must have at least the length of this value times the length of the refernce pre-miRNA
+  --cpu [int]           Number of CPU cores to use (Default: all available)
+  --cm_cutoff [float]   CMsearch bit score cutoff, given as ratio of the CMsearch bitscore of the CM against the refernce species (Default: 0.5)
+  --minlength [float]   CMsearch hit in the query species must have at least the length of this value times the length of the refernce pre-miRNA (Default: 0.7)
   --heuristic [True/False]
                         Perform a BLAST search of the reference miRNA in the query genome to identify candidate regions for the CMsearch. Majorly improves speed. (Default: True)
   --heur_blast_evalue [float]
                         Evalue filter for the BLASTn search that determines candidate regions for the CMsearch when running ncOrtho in heuristic mode. (Default: 0.5) (Set to 10 to turn off)
   --heur_blast_length [float]
-                        Length cutoff relative to the refernce pre-miRNA length for the BLASTn search that determines candidate regions for the CMsearch when running ncOrtho in heuristic mode.
-                        (Default: 0.5) (Set to 0 to turn off)
+                        Length cutoff for BLASTN search with which candidate regions for the CMsearch are identified.Cutoff is given as ratio of the reference pre-miRNA length (Default: 0.5) (Set to 0 to
+                        turn off)
   --cleanup [True/False]
                         Cleanup temporary files (Default: True)
   --refblast [<path>]   Path to BLASTdb of the reference species
