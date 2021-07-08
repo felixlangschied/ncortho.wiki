@@ -10,6 +10,7 @@
 * Path to directory that contains a covariance model for each reference miRNA
 * Filename of the model has to exactly match the identifier in the Tab separated miRNA input file
 * Covariance model file has to have the ending ".cm"
+* All other files in the directory are disregarded by ncOrtho
 
 ## Reference miRNAs
 
