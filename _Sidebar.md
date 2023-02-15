@@ -3,8 +3,8 @@
 #### [[Home]]
 
 ## Covariance Model construction
-#### [[Choosing core species]]
 #### [[Input Data]]
+#### [[Choosing core species]]
 #### [[Running CM construction]]
 
 ## Ortholog Search
