@@ -1,3 +1,1 @@
-# What is the reference species?
-
-# How phylogenetically diverse are the target species?
+Core species should be selected to maximize phylogenetic diversity while maintaining high levels of conserved microsynteny between the reference species and each respective core species.
