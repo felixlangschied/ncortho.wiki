@@ -10,4 +10,4 @@ ncCreate -p <parameters.yaml> -n <mirnas.tsv> -o <outdir>
 
 
 [[https://github.com/felixlangschied/ncortho/blob/master/ncOrtho/check/example_files/ortholog_distribution.png|width=400px]]
-
+*image_caption*
