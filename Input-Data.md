@@ -11,6 +11,7 @@ When preparing your input data, you will need one pairwise ortholog file per cor
 * be Tab separated
 * have orthologs of the **reference** species in the **first** column
 * have orthologs of the **core** species in the **second** column
+* can have any number of optional columns after that which will be ignored by ncOrtho
 
 Example:
 ```
