@@ -47,6 +47,7 @@ NC_003070.9	11649	13714	-	NP_171611
 NC_003070.9	23121	31227	+	NP_001184881
 NC_003070.9	31170	33171	-	NP_001322481
 ```
+**Important:** Irrespective of the type of ID used, the start and end position should be given for each **gene** (not for each possible isoform of a gene)
 
 ## Reference miRNAs
 
