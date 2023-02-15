@@ -67,7 +67,7 @@ hsa-mir-30e	NC_000001.11	40754355	40754446	+	GGGCAGUCUUUGCUACUGUAAACAUCCUUGACUGG
 hsa-mir-30c-1	NC_000001.11	40757284	40757372	+	ACCAUGCUGUAGUGUGUGUAAACAUCCUACACUCUCAGCUGUGAGCUCAAGGUGGCUGGGAGAGGGUUGUUUACUCCUUCUGCCAUGGA	NA
 hsa-mir-6733	NC_000001.11	43171652	43171712	-	GUGCUUGGGAAAGACAAACUCAGAGUUCCCUUCUUGUGAGCUCAGUGUCUGGAUUUCCUAG	NA
 ```
-You can retrieve this information from popular databases like [miRBase](http://www.mirbase.org/).
+You can retrieve this information from databases like [MirGeneDB](https://mirgenedb.org/) or [miRBase](http://www.mirbase.org/).
 
 ## Parameters file
 
