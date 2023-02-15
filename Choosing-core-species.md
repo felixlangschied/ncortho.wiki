@@ -9,3 +9,5 @@ ncCreate -p <parameters.yaml> -n <mirnas.tsv> -o <outdir>
 `ncCheck` will create two plots: one that shows the number of pairwise orthologs per species
 
 ![orthodist](https://github.com/felixlangschied/ncortho/blob/master/ncOrtho/check/example_files/ortholog_distribution.png =250x250)
+[[https://github.com/felixlangschied/ncortho/blob/master/ncOrtho/check/example_files/ortholog_distribution.png|width=100px]]
+
