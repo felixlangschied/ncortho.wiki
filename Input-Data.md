@@ -58,7 +58,7 @@ Information about all reference miRNAs has to be supplied in a single Tab separa
 4. Stop
 5. Strand (+ or -)
 6. pre-miRNA sequence
-7. mature miRNA sequence (no features that use the mature sequence are as of yet implemented. Therefore this column can be filled with a placeholder like "NA" or "None")
+7. mature miRNA sequence (no features that use the mature sequence are as of yet implemented. This column can be filled with a placeholder like "NA" or "None")
 
 Example:
 ```
