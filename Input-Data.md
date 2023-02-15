@@ -23,7 +23,7 @@ HUMAN00028	GORGO02144	1:1	978496
 ```
 An easy way to obtain this data is by using the [OMA Genome Pair View](https://omabrowser.org/oma/genomePW/). If your reference/core species set contains taxa that are not part of the OMA database, you might want to use [OMA standalone](https://omabrowser.org/standalone/) or another ortholog detection tool of your choice.
 
-It is important to remember however, that the IDs in the pairwise orthologs file need to have a **matching ID type** in the GFF3 file you are using! There are four different types of IDs in a (RefSeq) GFF file that ncOrtho can parse: "ID", "Name", "GeneID", "gene_id", "CDS". See below for an example for two lines from a GFF file and which ID corresponds to which keyword:
+It is important to remember however, that the IDs in the pairwise orthologs file need to have a **matching ID type** in the GFF3 file you are using! There are four different types of IDs in a (RefSeq) GFF file that ncOrtho can parse: "ID", "Name", "GeneID", "CDS". See below for an example for two lines from a GFF file and which ID corresponds to which keyword:
 
 ```
 NC_000001.11	BestRefSeq	gene	65419	71585	.	+	.	ID=gene-OR4F5;Dbxref=GeneID:79501,HGNC:HGNC:14825;Name=OR4F5;description=olfactory receptor family 4 subfamily F member 5;gbkey=Gene;gene=OR4F5;gene_biotype=protein_coding
