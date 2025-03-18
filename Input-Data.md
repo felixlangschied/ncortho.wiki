@@ -6,6 +6,7 @@
 * Tab separated file containing the position and sequence of each 
 miRNA for which a model should be constructed
 
+
 ## Pairwise orthologs
 When preparing your input data, you will need one pairwise ortholog file per core species you are using. These pairwise orthologs files should:
 * be Tab separated
@@ -109,3 +110,7 @@ genome: </path/to/GCF_002880775.1_genomic.fna>
 annotation: </path/to/GCF_002880775.1_genomic.gff>
 orthologs: </path/to/oma/PairwiseOrthologs/Homo_sapiens_rep-Pongo_abelii_rep.txt>
 ```
+
+### Note regarding the reference genome
+
+* When using chromosome-level assemblies as reference (e.g. human), it is worthwhile to consider filtering for chromosomal contigs to reduce computational overhead
