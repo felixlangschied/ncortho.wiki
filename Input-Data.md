@@ -23,11 +23,10 @@ HUMAN00028	GORGO02144	1:1	978496
 ```
 An easy way to obtain this data is by using the [OMA Genome Pair View](https://omabrowser.org/oma/genomePW/). If your reference/core species set contains taxa that are not part of the OMA database, you might want to use [OMA standalone](https://omabrowser.org/standalone/) or another ortholog detection tool of your choice.
 
-It is important to remember however, that the IDs in the pairwise orthologs file need to have a **matching ID type** in the GFF3 file you are using! There are four different types of IDs in a (RefSeq) GFF file that ncOrtho can parse: "ID", "Name", "GeneID", "CDS". See below for an example for two lines from a GFF file and which ID corresponds to which keyword:
+It is important to remember however, that the IDs in the pairwise orthologs file need to have a **matching ID type** in the GFF3 file you are using! There are three different types of IDs in a (RefSeq) GFF file that ncOrtho can parse: "ID", "Name", "GeneID". Use the `--idtype` flag to specify which identifier to use. See below for an example for a "gene" line from a GFF file that is read by ncOrtho:
 
 ```
 NC_000001.11	BestRefSeq	gene	65419	71585	.	+	.	ID=gene-OR4F5;Dbxref=GeneID:79501,HGNC:HGNC:14825;Name=OR4F5;description=olfactory receptor family 4 subfamily F member 5;gbkey=Gene;gene=OR4F5;gene_biotype=protein_coding
-NC_000001.11	BestRefSeq	CDS	65565	65573	.	+	0	ID=cds-NP_001005484.2;Parent=rna-NM_001005484.2;Dbxref=CCDS:CCDS30547.1,Ensembl:ENSP00000493376.2,GeneID:79501,Genbank:NP_001005484.2,HGNC:HGNC:14825;Name=NP_001005484.2;gbkey=CDS;gene=OR4F5;product=olfactory receptor 4F5;protein_id=NP_001005484.2;tag=MANE Select
 ```
 
 Keyword | Example 
@@ -35,9 +34,10 @@ Keyword | Example
 ID | OR4F5
 Name | OR4F5
 GeneID | 79501
-CDS | NP_001005484
 
-If you have difficulties with the automatic parsing you can also supply ncOrtho with an **ordered** tab-separated file of gene-locations like:
+If you have difficulties with the automatic parsing of the GFF files or if you want to use protein IDs in your ortholog file, it may be better provide pre-parsed information. To do this, you can also provide ncOrtho with annotations in an **ordered** tab-separated file of gene-locations (.tsv or .txt) instead of GFF files. 
+
+**Important:** When using protein IDs, use the start and end position of the corresponding **gene** (do not give the start and end position of each CDS)
 
 ```
 #Contig    Start    End    Strand    ID_from_orthology_file
@@ -47,7 +47,7 @@ NC_003070.9	11649	13714	-	NP_171611
 NC_003070.9	23121	31227	+	NP_001184881
 NC_003070.9	31170	33171	-	NP_001322481
 ```
-**Important:** Irrespective of the type of ID used, the start and end position should be given for each **gene** (not for each possible isoform of a gene)
+
 
 ## Reference miRNAs
 
