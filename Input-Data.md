@@ -25,7 +25,7 @@ An easy way to obtain this data is by using the [OMA Genome Pair View](https://o
 
 #### Identifier matching between ortholog file and annotation file
 
-It is important to remember however, that the IDs in the pairwise orthologs file need to have a **matching ID type** in the GFF3 file you are using! There are three different types of IDs in a (RefSeq) GFF file that ncOrtho can parse: "ID", "Name", "GeneID". Use the `--idtype` flag to specify which identifier to use. See below for an example for a "gene" line from a GFF file that is read by ncOrtho:
+The IDs in the pairwise orthologs file need to have a **matching ID type** in the GFF3 file you are using! There are three different types of IDs in a (RefSeq) GFF file that ncOrtho can parse: "ID", "Name", "GeneID". Use the `--idtype` flag to specify which identifier to use. See below for an example of a "gene" line from a GFF file that is read by ncOrtho:
 
 ```
 NC_000001.11	BestRefSeq	gene	65419	71585	.	+	.	ID=gene-OR4F5;Dbxref=GeneID:79501,HGNC:HGNC:14825;Name=OR4F5;description=olfactory receptor family 4 subfamily F member 5;gbkey=Gene;gene=OR4F5;gene_biotype=protein_coding
@@ -37,7 +37,7 @@ ID | OR4F5
 Name | OR4F5
 GeneID | 79501
 
-If you have difficulties with the automatic parsing of the GFF files or if you want to use protein IDs in your ortholog file, it may be better provide pre-parsed information. To do this, you can also provide ncOrtho with annotations in an **ordered** tab-separated file of gene-locations (.tsv or .txt) instead of GFF files. 
+If you have difficulties with the automatic parsing of the GFF files or if you want to use protein IDs in your ortholog file, it may be better provide pre-parsed information. To do this, provide ncOrtho with annotations in an **ordered** tab-separated file of gene-locations (.tsv or .txt) instead of GFF files. 
 
 **Important:** When using protein IDs, use the start and end position of the corresponding **gene** (do not give the start and end position of each CDS)
 
