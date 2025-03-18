@@ -23,6 +23,8 @@ HUMAN00028	GORGO02144	1:1	978496
 ```
 An easy way to obtain this data is by using the [OMA Genome Pair View](https://omabrowser.org/oma/genomePW/). If your reference/core species set contains taxa that are not part of the OMA database, you might want to use [OMA standalone](https://omabrowser.org/standalone/) or another ortholog detection tool of your choice.
 
+#### Identifier matching between ortholog file and annotation file
+
 It is important to remember however, that the IDs in the pairwise orthologs file need to have a **matching ID type** in the GFF3 file you are using! There are three different types of IDs in a (RefSeq) GFF file that ncOrtho can parse: "ID", "Name", "GeneID". Use the `--idtype` flag to specify which identifier to use. See below for an example for a "gene" line from a GFF file that is read by ncOrtho:
 
 ```
