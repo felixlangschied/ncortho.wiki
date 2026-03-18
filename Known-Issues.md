@@ -1,4 +1,4 @@
-## CM construction
+## T-coffee
 
 #### MAX_N_PID
 Example:
@@ -11,4 +11,17 @@ With the beta version of T-Coffee, you can increase the MAX_N_PID value accordin
 Include a similar line to the script calling ncOrtho for this:
 ```
 export MAX_N_PID_4_TCOFFEE=4194304
+```
+
+#### Core dumped
+
+Depending on your CPU architecture and the conda package of t-coffee that you are using, you may receive a core dumped error or an error starting with `[[: not found`. This issue has been reported to fixed after changing the shebang in the t-coffee wrapper script:
+
+```
+# Make sure that you run t-coffee version 13
+mamba install t-coffee=13
+# Find the wrapper
+which t_coffee
+# Edit wrapper
+sed -i '1s|#!/bin/sh|#!/bin/bash|' /path/to/bin/t_coffee
 ```
